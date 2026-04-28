@@ -1,0 +1,30 @@
+[2026-04-25T03:27:55.820Z] [INFO] Certificate 5: Name set to Qurbonov Jamshid Sherqo&#x27;zi o‘g‘li
+[2026-04-25T03:41:12.573Z] [INFO] Certificate 5: Name set to Qurbonov Jamshid Sherqo&#x27;zi o&#x27;g&#x27;li
+[2026-04-25T04:03:33.347Z] [INFO] Certificate 5: Name set to Abdulazizov Bozorqul Boboqulovich
+[2026-04-25T04:05:29.720Z] [INFO] Certificate 5: Name set to Abdulazizov Bozorqul Boboqulovich
+[2026-04-25T04:05:58.247Z] [INFO] Starting certificate generation for user 758431558
+{
+  "id": 5,
+  "certificateNumber": "BI № 005",
+  "step": "confirm",
+  "fullName": "Abdulazizov Bozorqul Boboqulovich",
+  "description": "2026-yil 6-apreldan 2026-yil 14-aprelgacha",
+  "date": "15.04.2026-yil"
+}
+[2026-04-25T04:05:58.434Z] [INFO] Certificate 5 created by admin 758431558 for Abdulazizov Bozorqul Boboqulovich
+[2026-04-25T05:17:13.449Z] [INFO] Certificate 6: Name set to Javohir
+[2026-04-25T05:17:45.081Z] [INFO] Starting certificate generation for user 5037709501
+{
+  "id": 6,
+  "certificateNumber": "BI № 006",
+  "step": "confirm",
+  "fullName": "Javohir",
+  "description": "Bl № 001\n2026-yil 6-apreldan 2026-yil 15-aprelgacha Termiz davlat muhandislik va agrotexnologiyalar universiteti huzuridagi &quot;Surxondaryo energiya audit&quot; o&#x27;quv metodik markazida 48 soatga mo&#x27;ljallangan &quot;Bino va inshootlarda energiya auditi o&#x27;tkazuvchi energiya auditorlarni tayyorlash va malakasini oshirish&quot; bo&#x27;yicha o&#x27;quv kursini muvaffaqiyatli tamomladi.",
+  "date": "15.04.2026 yil."
+}
+[2026-04-25T05:17:45.286Z] [INFO] Certificate 6 created by admin 5037709501 for Javohir
+[2026-04-25T09:22:59.610Z] [ERROR] Polling error
+{
+  "code": "EFATAL",
+  "message": "EFATAL: AggregateError"
+}

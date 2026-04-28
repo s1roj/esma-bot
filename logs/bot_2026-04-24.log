@@ -1,0 +1,71 @@
+[2026-04-24T11:03:55.933Z] [INFO] Bot started successfully
+[2026-04-24T11:04:12.451Z] [INFO] Bot started successfully
+[2026-04-24T11:05:55.278Z] [INFO] Bot started successfully
+[2026-04-24T11:26:01.099Z] [INFO] Certificate 1: Name set to Sirojiddin Turopov
+[2026-04-24T11:26:10.238Z] [INFO] Starting certificate generation for user 8351576246
+{
+  "id": 1,
+  "certificateNumber": "BI № 001",
+  "step": "confirm",
+  "fullName": "Sirojiddin Turopov",
+  "description": "2026-yil 6-apreldan 2026-yil 15-aprelgacha Termiz davlat muhandislik va agrotexnologiyalar universiteti huzuridagi Surxondaryo energiya audit o&#x27;quv metodik markazida 48 soatga mo&#x27;ljallangan Bino va inshootlarda energiya auditi o&#x27;tkazuvchi energiya auditorlarni tayyorlash va malakasini oshirish bo&#x27;yicha o&#x27;quv kursini muvaffaqiyatli tamomladi.",
+  "date": "2026-yil 6-apreldan"
+}
+[2026-04-24T11:26:10.490Z] [INFO] Certificate 1 created by admin 8351576246 for Sirojiddin Turopov
+[2026-04-24T11:28:25.090Z] [INFO] Bot started successfully
+[2026-04-24T11:42:03.698Z] [INFO] Bot started successfully
+[2026-04-24T11:42:04.094Z] [ERROR] Polling error
+{
+  "code": "EFATAL",
+  "message": "EFATAL: AggregateError"
+}
+[2026-04-24T11:46:47.459Z] [INFO] Bot started successfully
+[2026-04-24T11:53:45.529Z] [INFO] Bot started successfully
+[2026-04-24T14:01:54.313Z] [INFO] Certificate 2: Name set to Mamadiyarov Islom Abduvoxitovich
+[2026-04-24T14:02:23.709Z] [INFO] Starting certificate generation for user 5037709501
+{
+  "id": 2,
+  "certificateNumber": "BI № 002",
+  "step": "confirm",
+  "fullName": "Mamadiyarov Islom Abduvoxitovich",
+  "description": "2026-yil 6-apreldan 2026-yil 15-aprelgacha Termiz davlat muhandislik va agrotexnologiyalar universiteti huzuridagi &quot;Surxondaryo energiya audit&quot; o&#x27;quv metodik markazida 48 soatga mo&#x27;ljallangan &quot;Bino va inshootlarda energiya auditi o&#x27;tkazuvchi energiya auditorlarni tayyorlash va malakasini oshirish&quot; bo&#x27;yicha o&#x27;quv kursini muvaffaqiyatli tamomladi.",
+  "date": "15.04.2026 y."
+}
+[2026-04-24T14:02:23.977Z] [INFO] Certificate 2 created by admin 5037709501 for Mamadiyarov Islom Abduvoxitovich
+[2026-04-24T14:02:24.330Z] [ERROR] Generate certificate error
+{
+  "userId": 5037709501,
+  "error": "EFATAL: AggregateError"
+}
+[2026-04-24T14:03:35.545Z] [INFO] Certificate 3: Name set to Sirojiddin Turopov
+[2026-04-24T14:03:47.959Z] [INFO] Starting certificate generation for user 8351576246
+{
+  "id": 3,
+  "certificateNumber": "BI № 003",
+  "step": "confirm",
+  "fullName": "Sirojiddin Turopov",
+  "description": "2026-yil 6-apreldan 2026-yil 15-aprelgacha Termiz davlat muhandislik va agrotexnologiyalar universiteti huzuridagi Surxondaryo energiya audit o&#x27;quv metodik markazida 48 soatga mo&#x27;ljallangan Bino va inshootlarda energiya auditi o&#x27;tkazuvchi energiya auditorlarni tayyorlash va malakasini oshirish bo&#x27;yicha o&#x27;quv kursini muvaffaqiyatli tamomladi.",
+  "date": "2026-yil 6-apreldan"
+}
+[2026-04-24T14:03:48.195Z] [INFO] Certificate 3 created by admin 8351576246 for Sirojiddin Turopov
+[2026-04-24T14:05:13.013Z] [INFO] Certificate 4: Name set to Mamadiyarov Islom Abduvoxitovich
+[2026-04-24T14:05:28.385Z] [INFO] Starting certificate generation for user 5037709501
+{
+  "id": 4,
+  "certificateNumber": "BI № 004",
+  "step": "confirm",
+  "fullName": "Mamadiyarov Islom Abduvoxitovich",
+  "description": "2026-yil 6-apreldan 2026-yil 15-aprelgacha Termiz davlat muhandislik va agrotexnologiyalar universiteti huzuridagi &quot;Surxondaryo energiya audit&quot; o&#x27;quv metodik markazida 48 soatga mo&#x27;ljallangan &quot;Bino va inshootlarda energiya auditi o&#x27;tkazuvchi energiya auditorlarni tayyorlash va malakasini oshirish&quot; bo&#x27;yicha o&#x27;quv kursini muvaffaqiyatli tamomladi.",
+  "date": "15.04.2026 y."
+}
+[2026-04-24T14:05:28.571Z] [INFO] Certificate 4 created by admin 5037709501 for Mamadiyarov Islom Abduvoxitovich
+[2026-04-24T14:40:57.780Z] [ERROR] Polling error
+{
+  "code": "EFATAL",
+  "message": "EFATAL: AggregateError"
+}
+[2026-04-24T17:53:07.396Z] [ERROR] Polling error
+{
+  "code": "EFATAL",
+  "message": "EFATAL: AggregateError"
+}
